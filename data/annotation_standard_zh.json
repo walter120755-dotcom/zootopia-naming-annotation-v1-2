@@ -1,0 +1,1258 @@
+{
+  "title": "《疯狂动物城》命名实践标注标准",
+  "version": "1.1",
+  "codebook_version": "3.1-approved-framework",
+  "scope": "适用于 Full corpus、Close analysis、Reviewer QA、双人一致性与 Researcher adjudication。",
+  "levels": [
+    {
+      "id": "L0",
+      "title_zh": "语料治理与抽样",
+      "fields": [
+        {
+          "id": "item_id",
+          "display_name": "Item ID",
+          "definition_zh": "一个 naming event 的稳定编号；排序、筛选或多人合并数据时不得改变。",
+          "fill_zh": "填写或保留稳定、可重复识别的编号。",
+          "example": "ZOO-00012",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "identifier",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "research_tier",
+          "display_name": "Research Tier",
+          "definition_zh": "该事件与论文核心问题的相关层级。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Core",
+          "theory_zh": "根据《Zootopia》语料与本论文研究问题归纳的 project-specific / data-driven 分类。",
+          "field_type": "controlled_single",
+          "options": [
+            "Core",
+            "Peripheral",
+            "Context",
+            "Exclude",
+            "Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "researcher_governance"
+        },
+        {
+          "id": "close_analysis_selection",
+          "display_name": "Close Analysis Selection",
+          "definition_zh": "是否把该事件纳入深度多模态个案分析的研究者抽样决定。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Selected",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "controlled_single",
+          "options": [
+            "Selected",
+            "Reserve",
+            "Not Selected",
+            "Pending"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "researcher_governance"
+        }
+      ]
+    },
+    {
+      "id": "L1",
+      "title_zh": "情境配置",
+      "fields": [
+        {
+          "id": "scene_label",
+          "display_name": "Scene Label",
+          "definition_zh": "便于回查事件的简短、中性场景名称。",
+          "fill_zh": "填写不含解释性结论的场景短名。",
+          "example": "Carrot Days childhood bullying",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "narrative_stage",
+          "display_name": "Narrative Stage",
+          "definition_zh": "事件在《疯狂动物城》情节与人物发展进程中的阶段位置。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Childhood Aspiration / Trauma",
+          "theory_zh": "根据《Zootopia》语料与本论文研究问题归纳的 project-specific / data-driven 分类。",
+          "field_type": "controlled_single",
+          "options": [
+            "Childhood Aspiration / Trauma",
+            "Training / Institutional Entry",
+            "Professional Downgrading",
+            "First Judy-Nick Confrontation",
+            "Investigation / Forced Cooperation",
+            "Trust Formation",
+            "Public Crisis / Rupture",
+            "Reconciliation / Reappropriation",
+            "Institutional Recognition / Closure",
+            "World-Building / Social Discourse",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "field_activity",
+          "display_name": "Field: Activity",
+          "definition_zh": "命名发生时参与者正在进行的局部交际活动。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Insulting / Bullying",
+          "theory_zh": "Halliday & Matthiessen (2014) 的 context of situation 中 field 概念；本项目把活动值域适配为命名事件。",
+          "field_type": "controlled_single",
+          "options": [
+            "Addressing / Calling",
+            "Teasing / Banter",
+            "Insulting / Bullying",
+            "Warning / Advising",
+            "Institutional Assignment / Evaluation",
+            "Investigating / Negotiating",
+            "Apologizing / Reconciling",
+            "Public Reporting / Framing",
+            "Self-Explanation / Self-Assessment",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "field_domain",
+          "display_name": "Field: Domain of Experience",
+          "definition_zh": "该命名事件直接激活的经验领域或话题。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Species Identity; Occupation / Policing",
+          "theory_zh": "Halliday & Matthiessen (2014) 的 field/经验领域概念；具体选项为本语料适配。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Species Identity",
+            "Occupation / Policing",
+            "Rural / Urban Status",
+            "Predator / Prey Relations",
+            "Competence / Ability",
+            "Interpersonal Relationship",
+            "Institutional Membership",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "setting_circumstances",
+          "display_name": "Setting / Circumstances",
+          "definition_zh": "理解事件所必需的时间、地点和即时情境。",
+          "fill_zh": "填写理解本事件必需的地点、时刻和即时状况；保持事实性。",
+          "example": "Carrot Days; Judy pinned on the ground in front of other children.",
+          "theory_zh": "Hallidayan experiential context，并参考 Lu (2024) 对 circumstances/setting 的多模态描述。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "speaker",
+          "display_name": "Speaker",
+          "definition_zh": "说出 host utterance 的角色或稳定群体。",
+          "fill_zh": "填写规范角色名；群体发言使用稳定群体名称。",
+          "example": "Gideon Grey",
+          "theory_zh": "Halliday & Matthiessen (2014) 的 tenor participants；同时属于语料定位元数据。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "target",
+          "display_name": "Target",
+          "definition_zh": "被命名、称呼、分类或评价的角色或群体；不一定等于被说话者。",
+          "fill_zh": "填写真正被命名/评价的角色或群体；不要自动照抄 addressee。",
+          "example": "Young Judy Hopps",
+          "theory_zh": "Halliday & Matthiessen (2014) 的 tenor participants，经本项目扩展为命名事件的 discourse target。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tenor_power",
+          "display_name": "Tenor: Power Relation",
+          "definition_zh": "事件当下 speaker 与 target 之间的地位或互动权力关系。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Speaker Dominant",
+          "theory_zh": "Halliday & Matthiessen (2014) 的 tenor/status roles；等级值域为项目适配。",
+          "field_type": "controlled_single",
+          "options": [
+            "Speaker Dominant",
+            "Target Dominant",
+            "Approximately Equal",
+            "Contested / Shifting",
+            "Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tenor_contact",
+          "display_name": "Tenor: Contact / Familiarity",
+          "definition_zh": "事件当下 speaker 与 target 的熟悉程度或接触关系。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Acquainted",
+          "theory_zh": "Halliday & Matthiessen (2014) 的 tenor/contact roles；关系值域为项目适配。",
+          "field_type": "controlled_single",
+          "options": [
+            "Strangers / Minimal Contact",
+            "Acquainted",
+            "Colleagues / Institutional Contact",
+            "Friends / Partners",
+            "Family / Intimates",
+            "Hostile Familiarity",
+            "Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tenor_affect",
+          "display_name": "Tenor: Affect",
+          "definition_zh": "事件当下互动所呈现的正面、负面、中性或矛盾情感取向。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Negative",
+          "theory_zh": "Halliday & Matthiessen (2014) 的 tenor/sociometric affect；方向值域为项目适配。",
+          "field_type": "controlled_single",
+          "options": [
+            "Positive",
+            "Negative",
+            "Mixed / Ambivalent",
+            "Neutral",
+            "Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "title_zh": "命名事件描述",
+      "fields": [
+        {
+          "id": "av_event_window",
+          "display_name": "AV Event Window",
+          "definition_zh": "同时检查英语版和普通话版所使用的最小完整音视频时间窗。",
+          "fill_zh": "经音视频核验后填写 HH:MM:SS.mmm-HH:MM:SS.mmm；未核验则留空。",
+          "example": "00:05:07.000-00:05:17.000",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "timecode_range",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "st_host_utterance",
+          "display_name": "ST Host Utterance",
+          "definition_zh": "包含 ST naming expression 且保留充分局部意义的最小完整分句、句子或话轮。",
+          "fill_zh": "抄录包含 ST 命名片段的最小完整话语。",
+          "example": "I want you to remember this moment...a stupid, carrot farming dumb bunny.",
+          "theory_zh": "在已注明的上位理论基础上，为 character-directed naming 与 dubbing 语料作出的项目适配。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "tt_host_utterance",
+          "display_name": "TT Host Utterance",
+          "definition_zh": "与 ST 事件对应的普通话配音完整分句、句子或话轮。",
+          "fill_zh": "抄录成片中对应的普通话配音话语。",
+          "example": "你给我好好记着……除此以外你什么都干不了。",
+          "theory_zh": "在已注明的上位理论基础上，为 character-directed naming 与 dubbing 语料作出的项目适配。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "st_naming_expression",
+          "display_name": "ST Naming Expression",
+          "definition_zh": "ST 中执行命名、称呼、分类或显性人物标签功能的最小充分片段。",
+          "fill_zh": "只抄录 ST 命名表达本身，包括其内部修饰语，不包括外部评价分句。",
+          "example": "stupid, carrot farming dumb bunny",
+          "theory_zh": "在已注明的上位理论基础上，为 character-directed naming 与 dubbing 语料作出的项目适配。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "tt_naming_expression",
+          "display_name": "TT Naming Expression",
+          "definition_zh": "TT 中执行对应或新增命名、称呼、分类或显性人物标签功能的最小充分片段。",
+          "fill_zh": "只抄录 TT 命名表达本身；没有 overt naming expression 时留空并按 codebook 编码。",
+          "example": "该死的只会种萝卜的兔子",
+          "theory_zh": "在已注明的上位理论基础上，为 character-directed naming 与 dubbing 语料作出的项目适配。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "st_characterizing_cotext",
+          "display_name": "ST Characterizing Co-text",
+          "definition_zh": "ST host utterance 内、naming expression 外，对人物或关系建构有贡献的局部措辞。",
+          "fill_zh": "抄录 ST 中位于 naming expression 外、确实承担人物刻画作用的相邻文字；没有则留空。",
+          "example": "the next time you think you will ever be anything more than just...",
+          "theory_zh": "根据《Zootopia》语料与本论文研究问题归纳的 project-specific / data-driven 分类。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_characterizing_cotext",
+          "display_name": "TT Characterizing Co-text",
+          "definition_zh": "TT host utterance 内、TT naming expression 外，对人物或关系建构有贡献的局部措辞。",
+          "fill_zh": "抄录 TT 中位于 naming expression 外、确实承担人物刻画作用的相邻文字；没有则留空。",
+          "example": "除此以外你什么都干不了",
+          "theory_zh": "根据《Zootopia》语料与本论文研究问题归纳的 project-specific / data-driven 分类。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "st_naming_span",
+          "display_name": "ST Naming Span",
+          "definition_zh": "ST naming expression 在共享 AV window 中经核验的起止时间。",
+          "fill_zh": "只填写 ST 命名片段的精确起止时间，不使用字幕时间推测。",
+          "example": "00:05:15.000-00:05:17.000",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "timecode_range",
+          "options": [],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_naming_span",
+          "display_name": "TT Naming Span",
+          "definition_zh": "TT naming expression 在共享 AV window 中经核验的起止时间。",
+          "fill_zh": "只填写 TT 命名片段的精确起止时间，不把后续 co-text 包入。",
+          "example": "00:05:12.000-00:05:14.000",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "timecode_range",
+          "options": [],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "presentation_orientation",
+          "display_name": "Presentation Orientation",
+          "definition_zh": "该事件显性呈现的是 speaker 自身、他者、双方还是群体的角色信息。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Other-Presentation",
+          "theory_zh": "Culpeper (2001) 的 self-presentation / other-presentation；Mixed 与 Group 为项目扩展。",
+          "field_type": "controlled_single",
+          "options": [
+            "Self-Presentation",
+            "Other-Presentation",
+            "Reciprocal / Mixed Presentation",
+            "Group-Directed Presentation",
+            "Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "st_naming_syntactic_role",
+          "display_name": "ST Naming Syntactic / Discourse Role",
+          "definition_zh": "ST naming expression 在句法或话语中的整体位置。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Comparative Complement (than / as)",
+          "theory_zh": "SFL-informed grammatical description；句法/话语角色清单为本项目操作化。",
+          "field_type": "controlled_single",
+          "options": [
+            "Vocative / Direct Address",
+            "Referential NP: Subject",
+            "Referential NP: Object",
+            "Predicative Complement",
+            "Comparative Complement (than / as)",
+            "Apposition",
+            "Metalinguistic Mention / Quotation",
+            "Headline / Inscription",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_naming_syntactic_role",
+          "display_name": "TT Naming Syntactic / Discourse Role",
+          "definition_zh": "TT naming expression 在句法或话语中的整体位置。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Predicative Complement",
+          "theory_zh": "同一 SFL-informed 句法描述框架在 TT 中平行应用。",
+          "field_type": "controlled_single",
+          "options": [
+            "Vocative / Direct Address",
+            "Referential NP: Subject",
+            "Referential NP: Object",
+            "Predicative Complement",
+            "Comparative Complement (than / as)",
+            "Apposition",
+            "Metalinguistic Mention / Quotation",
+            "Headline / Inscription",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "st_primary_naming_type",
+          "display_name": "ST Primary Naming Type",
+          "definition_zh": "最能解释 ST 当地命名行为的主要 linguistic naming type。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Evaluative Label",
+          "theory_zh": "Culpeper (2001, pp. 193-195) 与 Leech (1999, pp. 109-113) 关于 address terms/social markers；referential、species-indexed 等值为项目扩展。",
+          "field_type": "controlled_single",
+          "options": [
+            "Species-Indexed Label",
+            "Occupational / Status Label",
+            "Evaluative Label",
+            "Nickname / Familiar Address",
+            "Relational Label",
+            "Formal / Institutional Address",
+            "Personal Name / Surname",
+            "Term of Endearment",
+            "Group Label",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "st_secondary_naming_types",
+          "display_name": "ST Secondary Naming Types",
+          "definition_zh": "ST 中同时成立、但不是 primary type 的其他 naming types。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Species-Indexed Label; Occupational / Status Label",
+          "theory_zh": "同 ST Primary Naming Type；secondary 机制用于保存同时成立的次类。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Species-Indexed Label",
+            "Occupational / Status Label",
+            "Evaluative Label",
+            "Nickname / Familiar Address",
+            "Relational Label",
+            "Formal / Institutional Address",
+            "Personal Name / Surname",
+            "Term of Endearment",
+            "Group Label",
+            "Other / Unclear",
+            "None"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_primary_naming_type",
+          "display_name": "TT Primary Naming Type",
+          "definition_zh": "最能解释 TT 当地命名行为的主要 linguistic naming type。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Evaluative Label",
+          "theory_zh": "Culpeper/Leech 上位类别在 TT 中平行应用；扩展值仍属项目 adaptation。",
+          "field_type": "controlled_single",
+          "options": [
+            "Species-Indexed Label",
+            "Occupational / Status Label",
+            "Evaluative Label",
+            "Nickname / Familiar Address",
+            "Relational Label",
+            "Formal / Institutional Address",
+            "Personal Name / Surname",
+            "Term of Endearment",
+            "Group Label",
+            "Other / Unclear",
+            "No Overt Naming Expression"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_secondary_naming_types",
+          "display_name": "TT Secondary Naming Types",
+          "definition_zh": "TT 中同时成立、但不是 primary type 的其他 naming types。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Species-Indexed Label; Occupational / Status Label",
+          "theory_zh": "同 TT Primary Naming Type；仅保存额外成立的类型。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Species-Indexed Label",
+            "Occupational / Status Label",
+            "Evaluative Label",
+            "Nickname / Familiar Address",
+            "Relational Label",
+            "Formal / Institutional Address",
+            "Personal Name / Surname",
+            "Term of Endearment",
+            "Group Label",
+            "Other / Unclear",
+            "None",
+            "No Overt Naming Expression"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "title_zh": "版本内多模态描述",
+      "fields": [
+        {
+          "id": "shared_visual_evidence",
+          "display_name": "Shared Visual Evidence",
+          "definition_zh": "共享画面中与该事件有关、可直接观察的动作、凝视、空间、构图和人物行为。",
+          "fill_zh": "只写看得见的证据，不在此栏解释人物效果。",
+          "example": "Judy is on the ground; Gideon looms above her while other children watch from a distance.",
+          "theory_zh": "Lu (2024) 的 representational/interactive elements，并受 Kress & van Leeuwen 视觉语法启发。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "visual_salience",
+          "display_name": "Visual Salience",
+          "definition_zh": "共享画面对该 naming event 的视觉凸显程度。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "High",
+          "theory_zh": "Lu (2024) 的 compositional salience，经本项目转化为事件级等级。",
+          "field_type": "controlled_single",
+          "options": [
+            "High",
+            "Medium",
+            "Low",
+            "Not Salient",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "st_vocal_focus",
+          "display_name": "ST Vocal Focus",
+          "definition_zh": "ST 表演中获得事件相关语音突出度的词语或片段。",
+          "fill_zh": "填写经听辨或声学核验的 ST 突出词/片段；证据不足填 Unverified。",
+          "example": "dumb bunny (verification pending)",
+          "theory_zh": "Lu (2024) 的 tone/volume 描述、dubbing prosody 研究与项目操作化。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_vocal_focus",
+          "display_name": "TT Vocal Focus",
+          "definition_zh": "TT 表演中获得事件相关语音突出度的词语或片段。",
+          "fill_zh": "填写经听辨或声学核验的 TT 突出词/片段；证据不足填 Unverified。",
+          "example": "兔子 (verification pending)",
+          "theory_zh": "Dubbing prosody，在 TT 中与 ST 平行描述。",
+          "field_type": "short_text",
+          "options": [],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "st_vocal_salience",
+          "display_name": "ST Vocal Salience",
+          "definition_zh": "ST naming event 相对其 host utterance 的语音前景化程度。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "High",
+          "theory_zh": "Lu (2024) 的 spoken-mode tone/volume，经项目适配为等级。",
+          "field_type": "controlled_single",
+          "options": [
+            "High",
+            "Medium",
+            "Low",
+            "Not Salient",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_vocal_salience",
+          "display_name": "TT Vocal Salience",
+          "definition_zh": "TT naming/rendering event 相对其 host utterance 的语音前景化程度。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "High",
+          "theory_zh": "Dubbing prosody，在 TT 中与 ST 平行描述。",
+          "field_type": "controlled_single",
+          "options": [
+            "High",
+            "Medium",
+            "Low",
+            "Not Salient",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "st_intermodal_relation",
+          "display_name": "ST Intermodal Relation",
+          "definition_zh": "ST 中为焦点意义服务的口语、声音和 mise-en-scène 之间的主要关系。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Reinforced",
+          "theory_zh": "Lu (2024) 基于 Nikolajeva & Scott (2000) 的四类 intermodal relation。",
+          "field_type": "controlled_single",
+          "options": [
+            "Complementary",
+            "Parallel",
+            "Reinforced",
+            "Contradictory",
+            "Not Salient",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "tt_intermodal_relation",
+          "display_name": "TT Intermodal Relation",
+          "definition_zh": "TT 中配音语言、声音和共享 mise-en-scène 之间的主要关系。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Reinforced",
+          "theory_zh": "Lu (2024) 的关系框架由字幕模式适配到配音的 verbal-vocal performance。",
+          "field_type": "controlled_single",
+          "options": [
+            "Complementary",
+            "Parallel",
+            "Reinforced",
+            "Contradictory",
+            "Not Salient",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "tt_synchrony_relevance",
+          "display_name": "TT Synchrony Relevance",
+          "definition_zh": "对该 TT 事件具有实际约束或塑形作用的 dubbing synchrony 维度。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Isochrony; Kinesic Synchrony",
+          "theory_zh": "Chaume (2012, pp. 68-70) 对 lip synchrony、isochrony 与 kinesic synchrony 的区分。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Phonetic / Lip Synchrony",
+            "Kinesic Synchrony",
+            "Isochrony",
+            "None / Low Relevance",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_descriptive"
+        },
+        {
+          "id": "tt_synchrony_fit",
+          "display_name": "TT Synchrony Fit",
+          "definition_zh": "TT 在已选相关 synchrony 维度上的实际适配情况。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Fits Without Evident Strain",
+          "theory_zh": "Chaume (2012) 的 synchrony 概念；适配质量等级为项目量表。",
+          "field_type": "controlled_single",
+          "options": [
+            "Fits Without Evident Strain",
+            "Fits With Minor Strain",
+            "Noticeable Mismatch",
+            "Not Assessable",
+            "Not Applicable"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "praat_evidence_status",
+          "display_name": "Praat Evidence Status",
+          "definition_zh": "该个案声学证据的可用、对齐与核验状态。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Available but Not Word-Aligned",
+          "theory_zh": "研究验证与 close-case 声学证据协议；属于项目质量控制。",
+          "field_type": "controlled_single",
+          "options": [
+            "Aligned and Verified",
+            "Available but Not Word-Aligned",
+            "Pending",
+            "Not Needed",
+            "Unavailable"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "validation_metadata"
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "title_zh": "人物刻画功能解释",
+      "fields": [
+        {
+          "id": "st_characterization_cue_types",
+          "display_name": "ST Characterization Cue Types",
+          "definition_zh": "ST naming event 所提示的人物信息类型；上位分组为 group membership、social role 和 personal category。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Group Membership / Identity — Species Attribution; Social Role — Occupational / Institutional Status; Personal Category — Competence / Agency Evaluation",
+          "theory_zh": "Culpeper (2001, pp. 74-76, 163-172) 提供 personal/social role/group membership 上位分组与 textual cues；破折号后的子类为项目 adaptation。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Group Membership / Identity — Species Attribution",
+            "Group Membership / Identity — Stereotype Activation",
+            "Group Membership / Identity — Stereotype Challenge",
+            "Social Role — Occupational / Institutional Status",
+            "Social Role — Relational Positioning",
+            "Personal Category — Competence / Agency Evaluation",
+            "Personal Category — Personality / Moral Evaluation",
+            "Personal Category — Affective Evaluation",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "tt_characterization_cue_types",
+          "display_name": "TT Characterization Cue Types",
+          "definition_zh": "TT naming event 及其 co-text 所提示的人物信息类型。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Group Membership / Identity — Species Attribution; Social Role — Occupational / Institutional Status; Personal Category — Competence / Agency Evaluation",
+          "theory_zh": "同一 Culpeper 上位框架在 TT 多模态证据中的平行应用；子类为项目 adaptation。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Group Membership / Identity — Species Attribution",
+            "Group Membership / Identity — Stereotype Activation",
+            "Group Membership / Identity — Stereotype Challenge",
+            "Social Role — Occupational / Institutional Status",
+            "Social Role — Relational Positioning",
+            "Personal Category — Competence / Agency Evaluation",
+            "Personal Category — Personality / Moral Evaluation",
+            "Personal Category — Affective Evaluation",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "st_characterizing_function",
+          "display_name": "ST Characterizing Function",
+          "definition_zh": "该事件在 ST 内如何参与人物或关系建构的简洁解释。",
+          "fill_zh": "写一条只谈 ST 的“证据→人物/关系作用”句，不与 TT 比较。",
+          "example": "Gideon reduces Judy to a supposedly stupid rural rabbit and denies the plausibility of professional mobility.",
+          "theory_zh": "Culpeper (2001) 的 characterisation cue 推断，并结合 SFL-informed multimodal interpretation。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "tt_characterizing_function",
+          "display_name": "TT Characterizing Function",
+          "definition_zh": "该事件在 TT 内如何参与人物或关系建构的简洁解释。",
+          "fill_zh": "写一条只谈 TT 的“证据→人物/关系作用”句，不先下跨版本结论。",
+          "example": "The Mandarin line explicitly construes Judy as fit only for carrot farming and incapable of anything else.",
+          "theory_zh": "Culpeper (2001) 的 characterisation cue 推断，适配到 dubbing 的多模态文本。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_interpretive"
+        },
+        {
+          "id": "narrative_character_arc",
+          "display_name": "Narrative Character Arc (Project-Specific Thread)",
+          "definition_zh": "事件所参与的《疯狂动物城》纵向人物/关系 thread；它是本项目索引，不是通用 arc taxonomy。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Judy: Species Identity; Judy: Professional Legitimacy",
+          "theory_zh": "《Zootopia》最终成片与 official screenplay 提供具体 thread；Culpeper (2001, p. 109) 的动态角色印象为一般依据。具体值是 data-driven，而非通用 taxonomy。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Judy: Species Identity",
+            "Judy: Professional Legitimacy",
+            "Nick: Fox Stereotype / Stigma",
+            "Nick: Institutional Recognition",
+            "Judy-Nick: Conflict / Mutual Labeling",
+            "Judy-Nick: Trust / Partnership",
+            "Film-Wide Predator / Prey Discourse",
+            "Peripheral Character Arc",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "researcher_interpretive"
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "title_zh": "ST-TT 比较关系",
+      "fields": [
+        {
+          "id": "primary_verbal_rendering_technique",
+          "display_name": "Primary Verbal Rendering Technique",
+          "definition_zh": "ST naming wording 到 TT wording 之间最主要的 product-oriented verbal operation。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Amplification / Explicitation",
+          "theory_zh": "Lu (2024) 与 Han & Wang 的类别经显式适配；Amplification/Explicitation 亦与 Chaume (2012) 的 dubbing operations 相容。",
+          "field_type": "controlled_single",
+          "options": [
+            "Literal / Direct Rendering",
+            "Omission",
+            "De-Labeling / Neutral Rendering",
+            "Semantic Shift",
+            "Functional Shift",
+            "Amplification / Explicitation",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_comparative"
+        },
+        {
+          "id": "secondary_verbal_rendering_techniques",
+          "display_name": "Secondary Verbal Rendering Techniques",
+          "definition_zh": "混合译法中作用于可分离成分的其他 verbal operations。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Literal / Direct Rendering",
+          "theory_zh": "与 Primary Verbal Rendering Technique 相同的 adapted taxonomy。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Literal / Direct Rendering",
+            "Omission",
+            "De-Labeling / Neutral Rendering",
+            "Semantic Shift",
+            "Functional Shift",
+            "Amplification / Explicitation",
+            "None",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_comparative"
+        },
+        {
+          "id": "verbal_realization_relation",
+          "display_name": "Verbal Realization Relation",
+          "definition_zh": "ST 与 TT 的人物刻画意义分别落在 naming expression、co-text 或两者之间的可观察结构关系。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Naming Expression Retained; Characterizing Co-text Added; Function Redistributed Between Naming and Co-text",
+          "theory_zh": "由 L2 中 naming expression/co-text 的平行描述推导；属于项目 data-driven 比较关系。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Naming Expression Retained",
+            "Naming Expression Expanded",
+            "Naming Expression Compressed",
+            "Naming Expression Omitted",
+            "Characterizing Co-text Added",
+            "Characterizing Co-text Omitted",
+            "Function Redistributed Between Naming and Co-text",
+            "Other / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "system_calculated_comparative"
+        },
+        {
+          "id": "naming_type_relation",
+          "display_name": "Naming Type Relation",
+          "definition_zh": "ST 与 TT primary/secondary naming types 之间的比较关系。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Same Primary Type",
+          "theory_zh": "由 ST/TT naming type 字段推导的项目比较关系。",
+          "field_type": "controlled_single",
+          "options": [
+            "Same Primary Type",
+            "Primary Type Shift",
+            "Type Added in TT",
+            "Type Lost in TT",
+            "No Overt TT Naming Expression",
+            "Mixed / Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "system_calculated_comparative"
+        },
+        {
+          "id": "vocal_focus_shift",
+          "display_name": "Vocal Focus Shift",
+          "definition_zh": "语音突出位置从 ST 到 TT 的变化。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Shifted Later",
+          "theory_zh": "基于 ST/TT 平行 vocal focus 描述的跨版本比较。",
+          "field_type": "controlled_single",
+          "options": [
+            "Retained on Corresponding Segment",
+            "Shifted Earlier",
+            "Shifted Later",
+            "Distributed",
+            "No Comparable Focus",
+            "Not Coded",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "system_calculated_comparative"
+        },
+        {
+          "id": "vocal_salience_shift",
+          "display_name": "Vocal Salience Shift",
+          "definition_zh": "语音前景化强度从 ST 到 TT 的变化。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Redistributed to Co-text",
+          "theory_zh": "基于 ST/TT 平行 vocal salience 描述的跨版本比较。",
+          "field_type": "controlled_single",
+          "options": [
+            "Retained",
+            "Increased",
+            "Decreased",
+            "Redistributed to Co-text",
+            "Not Coded",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "system_calculated_comparative"
+        },
+        {
+          "id": "temporal_alignment_shift",
+          "display_name": "Temporal Alignment Shift",
+          "definition_zh": "共享事件中 TT naming expression 相对 ST naming expression 的时间关系变化。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Earlier Onset",
+          "theory_zh": "Dubbing timing 与 isochrony-informed comparison。",
+          "field_type": "controlled_single",
+          "options": [
+            "Broadly Aligned",
+            "Earlier Onset",
+            "Later Onset",
+            "Longer Duration",
+            "Shorter Duration",
+            "Split / Distributed",
+            "Not Assessable"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "system_calculated_comparative"
+        },
+        {
+          "id": "intermodal_relation_change",
+          "display_name": "Intermodal Relation Change",
+          "definition_zh": "ST 与 TT 各自的主要 intermodal relation 是否保持或改变。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Retained",
+          "theory_zh": "Lu (2024) 的分析程序与结果框架，经适配用于 dubbing 比较。",
+          "field_type": "controlled_single",
+          "options": [
+            "Retained",
+            "Changed: Reinforced to Complementary",
+            "Changed: Complementary to Reinforced",
+            "Changed to Parallel",
+            "Changed to Contradictory",
+            "Other Change",
+            "Not Coded",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "system_calculated_comparative"
+        },
+        {
+          "id": "characterization_force_relation",
+          "display_name": "Characterization Force Relation",
+          "definition_zh": "在当前比较维度上，TT 相对 ST 的人物刻画力度关系。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Intensified",
+          "theory_zh": "由 RQ3 驱动的项目比较构念；值域为 data-driven。",
+          "field_type": "controlled_single",
+          "options": [
+            "Broadly Equivalent",
+            "Intensified",
+            "Attenuated",
+            "Neutralized",
+            "Qualitatively Shifted",
+            "Redistributed Across Resources",
+            "Newly Introduced",
+            "Mixed",
+            "Unclear"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_comparative"
+        },
+        {
+          "id": "comparative_rationale",
+          "display_name": "Comparative Rationale",
+          "definition_zh": "支持比较编码的简短、可复核证据链。",
+          "fill_zh": "按“ST 证据→TT 证据→比较关系”写一条简洁说明。",
+          "example": "ST compresses stupidity and rural/species labeling in one NP; TT retains the NP, adds evaluative/limiting material, and extends inability into co-text; therefore force is intensified and structurally redistributed.",
+          "theory_zh": "比较推断的 audit trail；确保结论可追溯到 ST/TT 证据。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "coder_comparative"
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "title_zh": "跨版本人物刻画结果",
+      "fields": [
+        {
+          "id": "cross_version_outcome_primary",
+          "display_name": "Cross-Version Characterization Outcome",
+          "definition_zh": "研究者综合多模态证据后，对焦点人物或关系 arc 作出的主要跨版本结果。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Intensified",
+          "theory_zh": "RQ3 的研究者级综合构念，整合 verbal、vocal、visual、timing 与 intermodal evidence。",
+          "field_type": "controlled_single",
+          "options": [
+            "Retained",
+            "Intensified",
+            "Attenuated",
+            "Neutralized",
+            "Qualitatively Shifted",
+            "Redistributed",
+            "Newly Introduced",
+            "Mixed / Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "researcher_only_final_conclusion"
+        },
+        {
+          "id": "outcome_components",
+          "display_name": "Outcome Components",
+          "definition_zh": "当总体结果为混合状态时，需要保留的次要结果成分。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Redistributed",
+          "theory_zh": "RQ3 的 project-specific mixed-outcome 保存机制。",
+          "field_type": "controlled_multi",
+          "options": [
+            "Retained",
+            "Intensified",
+            "Attenuated",
+            "Neutralized",
+            "Qualitatively Shifted",
+            "Redistributed",
+            "Newly Introduced",
+            "None",
+            "Unclear"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "researcher_only_final_conclusion"
+        },
+        {
+          "id": "outcome_summary",
+          "display_name": "Outcome Summary",
+          "definition_zh": "用一句话概括 target、arc、变化方向和主要证据的最终个案结论。",
+          "fill_zh": "用一句话写 target、thread、变化方向和最关键证据。",
+          "example": "The dubbing retains Judy's species/rural labeling but intensifies and redistributes the denial of professional competence through NP-internal additions and a following inability clause.",
+          "theory_zh": "个案级解释性综合，用于形成最终论文论断。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "researcher_only_final_conclusion"
+        },
+        {
+          "id": "evidence_sufficiency",
+          "display_name": "Evidence Sufficiency",
+          "definition_zh": "现有证据能够支持 verbal claim、multimodal claim，还是只能支持暂定/不足结论。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Sufficient for Verbal Claim",
+          "theory_zh": "研究质量控制：区分 verbal evidence 与真正经过核验的 multimodal evidence。",
+          "field_type": "controlled_single",
+          "options": [
+            "Sufficient for Verbal Claim",
+            "Sufficient for Multimodal Claim",
+            "Provisional",
+            "Insufficient"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "researcher_only_final_conclusion"
+        }
+      ]
+    },
+    {
+      "id": "L7",
+      "title_zh": "验证与审计轨迹",
+      "fields": [
+        {
+          "id": "coder_id",
+          "display_name": "Coder ID",
+          "definition_zh": "完成该条标注的标注员稳定编号。",
+          "fill_zh": "填写固定人员 ID，例如 coder_01；不要使用会变化的显示名。",
+          "example": "coder_01",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "identifier",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "codebook_version",
+          "display_name": "Codebook Version",
+          "definition_zh": "完成该条标注时使用的 schema/codebook 版本。",
+          "fill_zh": "由系统保存当前 codebook 版本；人工导入时保持原值。",
+          "example": "3.0-proposal",
+          "theory_zh": "项目治理与可复现语料设计；属于操作元数据，不主张为外部理论分类。",
+          "field_type": "identifier",
+          "options": [],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "automatically_supplied_metadata"
+        },
+        {
+          "id": "coding_confidence",
+          "display_name": "Coding Confidence",
+          "definition_zh": "标注员对本条完整编码结果的主观把握程度。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Medium",
+          "theory_zh": "标注 audit trail 与 adjudication triage。",
+          "field_type": "controlled_single",
+          "options": [
+            "High",
+            "Medium",
+            "Low"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "validation_metadata"
+        },
+        {
+          "id": "manual_review_flag",
+          "display_name": "Manual Review Flag",
+          "definition_zh": "本条需要后续人工复核的具体原因。",
+          "fill_zh": "只选择有独立证据支持的所有适用值；不要为了显得完整而堆叠选项。",
+          "example": "Naming Boundary; Audio / Vocal Evidence",
+          "theory_zh": "项目 validation 与复核队列管理。",
+          "field_type": "controlled_multi",
+          "options": [
+            "TT Transcription",
+            "ST-TT Alignment",
+            "Naming Boundary",
+            "Category Boundary",
+            "Audio / Vocal Evidence",
+            "Visual Evidence",
+            "Synchrony",
+            "Intermodal Relation",
+            "Duplicate / Event Split",
+            "Other",
+            "None"
+          ],
+          "required_full": true,
+          "required_close": true,
+          "entry_role": "validation_metadata"
+        },
+        {
+          "id": "second_coder_status",
+          "display_name": "Second-Coder Status",
+          "definition_zh": "该条是否进入并完成独立第二标注的流程状态。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Independently Coded",
+          "theory_zh": "Intercoder reliability workflow。",
+          "field_type": "controlled_single",
+          "options": [
+            "Not in Reliability Sample",
+            "Pending",
+            "Independently Coded",
+            "Compared",
+            "Adjudicated"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "validation_metadata"
+        },
+        {
+          "id": "adjudication_status",
+          "display_name": "Adjudication Status",
+          "definition_zh": "标注分歧是否需要裁决以及如何完成裁决。",
+          "fill_zh": "从下拉选项中选择一个最符合当前事件的值；证据不足时使用相应的 Unclear / Not Coded 选项。",
+          "example": "Resolved by Discussion",
+          "theory_zh": "Intercoder reliability 与 adjudication workflow。",
+          "field_type": "controlled_single",
+          "options": [
+            "Not Required",
+            "Pending",
+            "Resolved by Discussion",
+            "Resolved by Third Reviewer",
+            "Rule Revised"
+          ],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "validation_metadata"
+        },
+        {
+          "id": "resolution_note",
+          "display_name": "Resolution Note",
+          "definition_zh": "记录争议字段、双方值、决定性证据和最终处理的简短审计说明。",
+          "fill_zh": "写明争议字段、原有值、决定性证据、最终值及必要的版本变更。",
+          "example": "TT co-text kept separate from the naming NP; boundary rule clarified in v3.1.",
+          "theory_zh": "分歧解决的 audit trail。",
+          "field_type": "long_text",
+          "options": [],
+          "required_full": false,
+          "required_close": true,
+          "entry_role": "validation_metadata"
+        }
+      ]
+    }
+  ]
+}
